@@ -1,17 +1,16 @@
-# gestion_endroits_favoris
+# Gestion d'endroits favoris
 
-A new Flutter project.
+Application mobile Flutter permettant d'enregistrer, localiser et consulter ses endroits favoris.
 
-## Getting Started
+## Prérequis
 
-This project is a starting point for a Flutter application.
+* **Flutter** : 3.47.0 (Dart 3.13.0)
+* **Java / JDK** : 25.0.2 (fourni avec Android Studio JBR)
+* **Gradle** : 9.3.1 (`android/gradle/wrapper/gradle-wrapper.properties`)
+* Un émulateur Android ou un téléphone physique avec le débogage USB activé
 
-A few resources to get you started if this is your first Flutter project:
+## Installation et lancement
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Installer les dépendances :
+   ```bash
+   flutter pub get
